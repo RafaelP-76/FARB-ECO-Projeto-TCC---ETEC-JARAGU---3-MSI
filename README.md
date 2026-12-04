@@ -1,4 +1,4 @@
-# FARB-ECO-Projeto-TCC---ETEC-JARAGUÁ---3-MSI
+# FARB ECO Projeto TCC ETEC JARAGUÁ - 3º MSI
 
 FARB Eco
 O FARB Eco é um projeto de irrigação inteligente voltado para o ambiente doméstico, criado com o objetivo de evitar o desperdício de água, incentivar a sustentabilidade e facilitar o cuidado diário com as plantas.
