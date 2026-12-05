@@ -2,7 +2,7 @@
 // Configuração do banco de dados do projeto FARB Eco
 define('DB_SERVER', 'localhost');
 define('DB_USERNAME', 'root');
-define('DB_PASSWORD', 'Ra220906@');
+define('DB_PASSWORD', '');
 define('DB_NAME', 'farbeco');
 
 // Configuração padrão da ESP32 do FARB Eco
